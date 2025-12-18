@@ -1,4 +1,3 @@
-# Running and Deploying
 On this page you will learn how you can deploy or run the application.
 ## Running
 Running the application is pretty strait forward and you will only need to compile it and sett the Enviroment Variables. To compile MiniWeb you can use the makefile. Make sure you have make and gcc installed on your system. The only command needed is to run ```make build```. This will compile and create a ```program``` file inside the /bin directory. Setting the Enviroment variables is super simple too. You can use the ```export NAME=VALUE``` command to quickly add the needed Envs (see Envs for more info). To start up MiniWeb after compiling you can use the command ```./bin/program```. This assumes you are in the project root directory.
