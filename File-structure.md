@@ -1,4 +1,3 @@
-# The File structure
 The file structure is structured into different directories. The most important directories are /app and maybe /bin if you want to run the program. /app is where all the files for the website is going to live and MiniWeb is useing a enviroment variable to get where the /app directory is. This means you can change where the website files live.
 ```
 └── MiniWeb/
